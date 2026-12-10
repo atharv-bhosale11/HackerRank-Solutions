@@ -5,11 +5,12 @@ This directory contains my solutions to HackerRank's Python Introduction challen
 ## 📚 Problems Solved
 
 | No. | Problem Name | Concepts Covered |
-|:---:|---|---|
+|---|---|---|
 | 01 | Hello World | Print Statements, Basic Syntax |
 | 02 | If-Else | Conditional Statements |
 | 03 | Arithmetic Operators | Arithmetic Operations |
 | 04 | Division | Integer Division, Float Division |
+| 05 | [Print Function]| For Loop, range(), print(), end parameter |
 
 ## 🛠️ Language Used
 
