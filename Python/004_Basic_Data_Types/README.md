@@ -17,6 +17,8 @@ This folder contains Python solutions to HackerRank challenges focused on Python
 
 - Understand Python lists and their operations.
 - Learn how to create lists using list comprehensions.
+- Generate coordinate combinations using multiple ranges.
+- Learn how to remove duplicate elements using sets.
 - Understand nested iterations and conditional filtering.
 - Understand type conversion between lists and sets.
 - Sort list elements in ascending and descending order.
