@@ -16,18 +16,19 @@ This directory contains my solutions to HackerRank's Python Introduction challen
 
 - Python 3
 
-## 🎯 Learning Objectives
+### Learning Objectives
 
-- Understand Python syntax and basic programming structure.
-- Work with conditional statements.
-- Perform arithmetic operations.
-- Understand integer and floating-point division. 
-- Develop problem-solving and logical thinking skills.
+- Understand Python syntax and basic program structure.
+- Learn how to use print statements and take user input.
+- Apply conditional statements (`if`, `elif`, `else`).
+- Perform arithmetic operations using Python operators.
+- Understand integer division and floating-point division.
+- Use `for` loops and `range()` for iteration.
+- Learn how to control output using the `print()` function and its `end` parameter.
+- Develop logical thinking and problem-solving skills through coding challenges.
 
 ## 📌 Platform
 
 [HackerRank – Python Practice](https://www.hackerrank.com/domains/python)
 
 ---
-
-**Part of my journey to strengthen Python programming fundamentals through consistent coding practice.**
