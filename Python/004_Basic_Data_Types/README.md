@@ -1,31 +1,32 @@
-# 004. Basic Data Types
+# Python – Basic Data Types
 
-This folder contains Python solutions to HackerRank challenges focused on Python's basic data types, including lists and list comprehensions.
+This folder contains Python practice programs from HackerRank's **Basic Data Types** section. These challenges focus on working with lists, nested lists, dictionaries, sets, and basic data manipulation.
 
-## 📚 Problem List
+## 📂 Programs
 
-| No. | Problem Name | Concepts Covered |
-|---|---|---|
-| 01 | [List Comprehensions](https://github.com/atharv-bhosale11/HackerRank-Solutions/blob/main/Python/004_Basic_Data_Types/01_List_Comprehensions.py) | List Comprehensions, Nested Loops, Conditional Expressions, Lists |
-| 02 | [Find the Runner-Up Score](https://github.com/atharv-bhosale11/HackerRank-Solutions/blob/main/Python/004_Basic_Data_Types/02_Runnerup_Score.py) | Lists, Sets, Type Conversion, Removing Duplicates, Sorting, List Indexing |
-
-## 🛠️ Language Used
-
-- Python 3
+| No. | Program | Description | Concepts Covered |
+|---|---|---|---|
+| 01 | List Comprehensions | Generate a list of coordinates using list comprehensions. | Lists, List Comprehensions, Nested Loops, Conditions |
+| 02 | Find the Runner-Up Score | Find the second-highest distinct score from a list. | Lists, Sets, Sorting, Type Conversion |
+| 03 | Nested Lists | Find the student(s) with the second-lowest grade and print their names alphabetically. | Nested Lists, Sets, Sorting, List Iteration |
+| 04 | Finding the Percentage | Calculate the average marks of a student using a dictionary. | Dictionaries, Lists, `sum()`, `len()`, String Formatting |
 
 ## 🎯 Learning Objectives
 
-- Understand Python lists and their operations.
-- Learn how to create lists using list comprehensions.
-- Generate coordinate combinations using multiple ranges.
-- Learn how to remove duplicate elements using sets.
-- Understand nested iterations and conditional filtering.
-- Understand type conversion between lists and sets.
-- Sort list elements in ascending and descending order.
-- Access list elements using indexing.
-- Develop logical thinking and problem-solving skills through coding challenges.
+- Understand Python lists and nested lists.
+- Practise list comprehensions and nested iterations.
+- Extract and process data from lists and dictionaries.
+- Solve programming problems using Python fundamentals.
 
-## 🔗 HackerRank Practice
+## 🛠️ Technologies Used
+
+- Python 3
+- HackerRank
+
+## 📚 Learning Source
 
 [HackerRank – Python](https://www.hackerrank.com/domains/python)
 
+---
+
+**Goal:** Strengthen Python fundamentals through practical coding challenges and improve logical problem-solving skills.
