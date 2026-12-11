@@ -15,6 +15,10 @@ This folder contains Python practice programs from HackerRank's **Basic Data Typ
 
 - Understand Python lists and nested lists.
 - Practise list comprehensions and nested iterations.
+- Perform list operations and element manipulation.
+- Remove duplicate elements using sets.
+- Understand dictionary key-value pairs.
+- Apply sorting and indexing techniques.
 - Extract and process data from lists and dictionaries.
 - Solve programming problems using Python fundamentals.
 
