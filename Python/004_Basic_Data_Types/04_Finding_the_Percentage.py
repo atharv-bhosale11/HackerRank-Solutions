@@ -8,3 +8,17 @@ The query_name is 'beta'.
 
 Beta's average score is calculated using the marks associated with the name 'beta'.
 """
+
+if __name__ == '__main__':
+    n = int(input())
+    student_marks = {}
+    for _ in range(n):
+        name, *line = input().split()
+        scores = list(map(float, line))
+        student_marks[name] = scores
+    query_name = input()
+    
+total = sum(student_marks[query_name])
+average = total / len(student_marks[query_name])
+
+print(f"{average:.2f}")
