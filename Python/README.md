@@ -42,6 +42,9 @@ HackerRank-Solutions/
 - Introduction
 - Loops
 - Basic Data Types
+- Lists and List Comprehensions
+- Nested Lists
+- Dictionaries
 - Sets
 - Problem Solving
 
