@@ -13,4 +13,9 @@ Input Format
 - The second line contains n space-separated integers describing the elements of the tuple.
 Output Format
 Print the hash value of the tuple.
-"""
+""" 
+
+if __name__ == '__main__':
+    n = int(input())
+    integer_list = map(int, input().split())
+    print(hash(tuple(integer_list)))
