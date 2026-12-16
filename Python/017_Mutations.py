@@ -35,3 +35,16 @@ abracadabra
 Sample Output
 abrackdabra
 """
+
+def mutate_string(string, position, character):
+    part1 = string[:position]
+    part2 = character
+    part3 = string[position + 1:]
+    result = part1 + part2+part3
+    return result 
+
+if __name__ == '__main__':
+    s = input()
+    i, c = input().split()
+    s_new = mutate_string(s, int(i), c)
+    print(s_new)
