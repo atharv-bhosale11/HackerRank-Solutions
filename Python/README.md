@@ -37,6 +37,10 @@ Solutions are organized sequentially using numbered Python files to make navigat
 | 016 | What's Your Name? | [View Solution](016_What's_Your_Name?.py) |
 | 017 | Mutate String | [View Solution](017_Mutations.py) |
 | 018 | Find a String | [View Solution](018_Find_a_string.py) |
+| 019 | String Validators | [View Solution](019_String_Validators.py) |
+| 020 | Text Alignment | [View Solution](020_Text_Alignment.py) |
+| 021 | Text Wrap | [View Solution](021_Text_Wrap.py) |
+| 022 | Designer Door Mat | [View Solution](022_Designer_Door_Mat.py) |
 
 ## Concepts Covered
 
@@ -61,6 +65,8 @@ Solutions are organized sequentially using numbered Python files to make navigat
 - String Traversal
 - Substring Searching
 - String Mutability and Immutability
+- String Validation
+- Text Formatting and Alignment
 
 ### Problem-Solving Techniques
 - Logical Thinking
@@ -81,7 +87,3 @@ Solutions are organized sequentially using numbered Python files to make navigat
 ## Platform
 
 **HackerRank:** [Python Practice](https://www.hackerrank.com/domains/python)
-
----
-
-*This repository is continuously updated as I solve more Python programming challenges.*
