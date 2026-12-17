@@ -36,7 +36,7 @@ Solutions are organized sequentially using numbered Python files to make navigat
 | 015 | String Split and Join | [View Solution](015_Split_and_Join.py) |
 | 016 | What's Your Name? | [View Solution](016_What's_Your_Name?.py) |
 | 017 | Mutate String | [View Solution](017_Mutations.py) |
-| 018 | Find a String | [View Solution](018_Find a string.py) |
+| 018 | Find a String | [View Solution](018_Find_a_string.py) |
 
 ## Concepts Covered
 
