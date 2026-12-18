@@ -42,6 +42,7 @@ Solutions are organized sequentially using numbered Python files to make navigat
 | 021 | Text Wrap | [View Solution](021_Text_Wrap.py) |
 | 022 | Designer Door Mat | [View Solution](022_Designer_Door_Mat.py) |
 | 023 | String Formatting | [View Solution](Python/023_String_Formatting.py) |
+| 024 | Alphabet Rangoli | [View Solution](Python/024_Alphabet_Rangoli.py) |
 
 ## Concepts Covered
 
@@ -69,6 +70,7 @@ Solutions are organized sequentially using numbered Python files to make navigat
 - String Validation
 - Text Formatting and Alignment
 - String Capitalization
+- String Pattern Generation
 
 ### Number Formatting
 - Decimal Representation
