@@ -43,6 +43,7 @@ Solutions are organized sequentially using numbered Python files to make navigat
 | 022 | Designer Door Mat | [View Solution](022_Designer_Door_Mat.py) |
 | 023 | String Formatting | [View Solution](Python/023_String_Formatting.py) |
 | 024 | Alphabet Rangoli | [View Solution](Python/024_Alphabet_Rangoli.py) |
+| 025 | Capitalize! | [View Solution](Python/025_Capitalize.py) |
 
 ## Concepts Covered
 
