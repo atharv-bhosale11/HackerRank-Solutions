@@ -65,3 +65,7 @@ def print_rangoli(size):
         lines.append(pattern.center(width, "-"))
 
     print("\n".join(lines))
+
+if __name__ == '__main__':
+    n = int(input())
+    print_rangoli(n)
