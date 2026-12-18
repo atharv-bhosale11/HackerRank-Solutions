@@ -41,6 +41,7 @@ Solutions are organized sequentially using numbered Python files to make navigat
 | 020 | Text Alignment | [View Solution](020_Text_Alignment.py) |
 | 021 | Text Wrap | [View Solution](021_Text_Wrap.py) |
 | 022 | Designer Door Mat | [View Solution](022_Designer_Door_Mat.py) |
+| 023 | String Formatting | [View Solution](Python/023_String_Formatting.py) |
 
 ## Concepts Covered
 
@@ -67,6 +68,15 @@ Solutions are organized sequentially using numbered Python files to make navigat
 - String Mutability and Immutability
 - String Validation
 - Text Formatting and Alignment
+- String Capitalization
+
+### Number Formatting
+- Decimal Representation
+- Octal Representation
+- Hexadecimal Representation
+- Binary Representation
+- Number Conversion Using `format()`
+- Right Alignment Using `rjust()`
 
 ### Problem-Solving Techniques
 - Logical Thinking
