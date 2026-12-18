@@ -43,3 +43,25 @@ e
 The middle row contains all letters in descending order, followed by ascending order (without repeating the middle letter):
 e-d-c-b-a-b-c-d-e
 """
+
+
+def print_rangoli(size):
+    alphabet = "abcdefghijklmnopqrstuvwxyz"
+    width = 4 * size - 3
+    lines = []
+
+    for i in range(2 * size - 1):
+        level = min(i, 2 * size - 2 - i)
+
+        letters = []
+
+        for j in range(level + 1):
+            letters.append(alphabet[size - 1 - j])
+
+        for j in range(level - 1, -1, -1):
+            letters.append(alphabet[size - 1 - j])
+
+        pattern = "-".join(letters)
+        lines.append(pattern.center(width, "-"))
+
+    print("\n".join(lines))
