@@ -91,11 +91,13 @@ Solutions are organized sequentially using numbered Python files to make navigat
 
 ## Learning Objectives
 
-- Strengthen Python programming fundamentals.
-- Understand built-in Python functions and methods.
-- Practice different data structures and their operations.
-- Improve logical thinking and problem-solving abilities.
-- Develop a consistent coding practice through HackerRank challenges.
+- Build a strong foundation in Python programming concepts and syntax.
+- Gain practical experience with Python's built-in functions, methods, and modules.
+- Understand and apply data structures such as lists, tuples, sets, and dictionaries.
+- Develop problem-solving skills through logical thinking and efficient coding practices.
+- Strengthen understanding of string manipulation, loops, conditional statements, and functions.
+- Improve code readability, accuracy, and efficiency.
+- Prepare for technical interviews through consistent practice of HackerRank challenges.
 
 ## Platform
 
