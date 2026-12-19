@@ -11,5 +11,38 @@ Finally, print each modified substring on a separate line.
 Function Description
 Complete the function merge_the_tools(string, k).
 
+Parameters:
+- string s: The input string to analyze.
+- int k: The length of each substring.
+Output:
 
+Print each modified substring on a new line. The function does not need to return anything.
+Input Format
+- The first line contains a string s.
+- The second line contains an integer k, representing the length of each substring.
+Constraints
+- 1 ≤ |s| ≤ 10⁴
+- 1 ≤ k ≤ |s|
+- k is a factor of the length of s.
+Sample Input
+AABCAAADA
+3
+Sample Output
+AB
+CA
+AD
+Explanation
+The original string is divided into three equal-sized substrings:
+AAB
+CAA
+ADA
+After removing repeated characters while preserving their original order:
+Original Substring	Modified Substring
+AAB	AB
+CAA	CA
+ADA	AD
+Therefore, the final output is:
+AB
+CA
+AD
 """
