@@ -45,6 +45,7 @@ Solutions are organized sequentially using numbered Python files to make navigat
 | 024 | Alphabet Rangoli | [View Solution](Python/024_Alphabet_Rangoli.py) |
 | 025 | Capitalize! | [View Solution](Python/025_Capitalize.py) |
 | 026 | The_Minion_Game | [View Solution](Python/026_The_Minion_Game.py)
+| 027 | Merge_the_Tools! | [View Solution](Python/027_Merge_the_Tools!.py)
 
 ## Concepts Covered
 
