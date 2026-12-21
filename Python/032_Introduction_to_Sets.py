@@ -53,3 +53,13 @@ Average:
 Therefore, the output is:
 169.375
 """
+
+def average(array): 
+    
+    
+
+if __name__ == '__main__':
+    n = int(input())
+    arr = list(map(int, input().split()))
+    result = average(arr)
+    print(result)
