@@ -55,7 +55,14 @@ Therefore, the output is:
 """
 
 def average(array): 
+    # your code goes here
+    unique = set(array) 
     
+    total = sum(unique)
+    
+    result = total / len(unique)
+    
+    return round(result,3)
     
 
 if __name__ == '__main__':
