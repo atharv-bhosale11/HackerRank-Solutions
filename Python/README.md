@@ -47,6 +47,7 @@ Solutions are organized sequentially using numbered Python files to make navigat
 | 026 | The_Minion_Game | [View Solution](Python/026_The_Minion_Game.py)
 | 027 | Merge_the_Tools! | [View Solution](Python/027_Merge_the_Tools!.py)
 | 028 | Itertools Product | [View Solution](Python/028_itertools.product().py)
+| 029 | Collections Counter() | [View Solution](Python/029_collections.Counter().py)
 
 ## Concepts Covered
 
