@@ -41,3 +41,24 @@ Explanation
 - Customer 6 cannot purchase size 10 because it is unavailable.
 Total money earned = 55 + 45 + 40 + 60 = $200.
 """
+
+from collections import Counter 
+
+x = int(input())
+
+shoes = list(map(int,input().split())) 
+
+count = Counter(shoes)
+
+N= int(input())
+
+total = 0
+
+for i in range(N):
+    size,price = map(int,input().split())
+   
+    if count[size] > 0:
+        total = total + price
+        count[size] -= 1
+        
+print(total)
