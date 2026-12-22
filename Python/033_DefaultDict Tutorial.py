@@ -84,3 +84,4 @@ for i in range(m):
         print(*A[word])
     else:
         print(-1)
+ 
