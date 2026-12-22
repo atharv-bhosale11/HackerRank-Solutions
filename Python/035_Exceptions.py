@@ -11,7 +11,7 @@ a = 1b = 0print(a // b)
 
 Output:
 ZeroDivisionError: integer division or modulo by zero
-
+ 
 2. ValueError
 This exception occurs when a function receives an inappropriate value.
 
