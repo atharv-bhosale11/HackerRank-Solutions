@@ -16,7 +16,7 @@ The date is provided in the format:
 MM DD YYYY
 Constraints
 The input date is a valid date.
-Output Format
+Output Format 
 Print the correct day of the week in capital letters.
 Sample Input
 08 05 2015
