@@ -58,3 +58,19 @@ Error Code: integer division or modulo by zero
 Error Code: invalid literal for int() with base 10: '$'
 3
 """
+
+T = int(input())
+
+for i in range(T):
+    try:
+        a, b = input().split()
+        
+        result = int(a) // int (b)
+        
+        print(result)
+
+    except ZeroDivisionError as e:
+        print("Error Code:",e)
+        
+    except ValueError as e:
+        print("Error Code:",e)
