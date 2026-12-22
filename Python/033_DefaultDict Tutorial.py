@@ -66,3 +66,21 @@ The word b appears at positions 3 and 5 in Group A.
 Output:
 3 5
 """
+
+from collections import defaultdict
+
+n, m = map(int,input().split())
+
+A = defaultdict(list)
+
+for i in range(n):
+    word = input()
+    A[word].append(i + 1)
+    
+for i in range(m):
+    word = input()
+    
+    if word in A:
+        print(*A[word])
+    else:
+        print(-1)
