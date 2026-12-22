@@ -32,3 +32,11 @@ August 5, 2015, was a Wednesday.
 Therefore, the output is:
 WEDNESDAY
 """
+
+import calendar
+
+month, day, year = map(int,input().split())
+
+result = calendar.weekday(year,month,day)
+
+print(calendr.day_name[result].upper())
