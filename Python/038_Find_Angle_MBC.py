@@ -1,4 +1,16 @@
 """
+          A
+          |\
+          | \
+          |  \
+          |   \
+          |    M
+          |   / \
+      90° |  /   \
+          | /     \
+          B--------C
+           ∠MBC
+           
 Problem Statement
 ABC is a right triangle, 90° at B.
 
