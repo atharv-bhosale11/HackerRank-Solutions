@@ -52,3 +52,24 @@ Average marks:
 \frac{92+82+94+55+82}{5}=81.00
 \]
 """
+
+from collections import namedtuple
+
+N = int(input())
+
+columns = input().split()
+
+Student = namedtuple('Student',columns)
+
+total = 0
+
+for i in range(N):
+    data = input().split()
+    
+    student = Student(*data)
+    
+    total = total + int(student.MARKS)
+    
+avg = total / N
+
+print("%.2f"% avg)
