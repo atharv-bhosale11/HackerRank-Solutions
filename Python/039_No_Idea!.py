@@ -56,5 +56,5 @@ for i in arr:
         happiness = happiness + 1
     elif i in B:
         happiness = happiness - 1
-        
+         
 print(happiness)
