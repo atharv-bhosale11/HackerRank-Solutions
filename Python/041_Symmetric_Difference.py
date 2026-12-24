@@ -11,7 +11,7 @@ Input Format
 4. The fourth line contains N space-separated integers representing set B.
 Output Format
 Print the symmetric difference integers in ascending order, one integer per line.
-Sample Input
+Sample Input 
 4
 2 4 5 9
 4
