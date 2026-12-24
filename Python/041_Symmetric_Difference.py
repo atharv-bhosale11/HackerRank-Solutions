@@ -23,3 +23,16 @@ Sample Output
 11
 12
 """
+
+M = int(input())
+
+A = set(map(int,(input().split())))
+
+N = int(input())
+
+B = set(map(int,(input().split())))
+
+result= A.symmetric_difference(B)
+
+for i in sorted(result):
+    print(i)
