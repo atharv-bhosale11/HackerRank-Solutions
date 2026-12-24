@@ -36,3 +36,24 @@ POTATO CHIPS 60
 APPLE JUICE 20
 CANDY 20
 """
+
+from collections import OrderedDict
+
+N = int(input())    
+
+items = OrderedDict()
+
+for i in range(N):
+    data = input().split()
+    
+    name = " ".join(data[:-1])
+    price = int(data[-1])
+    
+    if name in items:
+        items[name] = items[name] + price
+    else:
+        items[name] = price
+        
+for name,price in items.items():
+    print(name,price)
+
