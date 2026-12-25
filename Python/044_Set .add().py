@@ -10,7 +10,7 @@ Input Format
 - The first line contains an integer N, representing the total number of country stamps.
 - The next N lines contain the names of the countries where the stamps are from.
 Output Format
-Print the total number of distinct country stamps on a single line.
+Print the total number of distinct country stamps on a single line. 
 Sample Input
 7
 UK
