@@ -15,7 +15,7 @@ Output Format
 Print all possible combinations of the string's characters, from length 1 to k, in lexicographically sorted order.
 
 Print each combination on a separate line.
-Sample Input
+Sample Input 
 HACK 2
 
 Sample Output
