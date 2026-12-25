@@ -25,3 +25,13 @@ Sample Output
 5
 """
 
+N = int(input())
+
+countries = set()
+
+for i in range(N):
+    counrty = input()
+    countries.add(counrty)
+
+print(len(countries))
+
