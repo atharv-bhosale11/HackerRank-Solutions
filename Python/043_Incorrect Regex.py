@@ -11,7 +11,7 @@ Output Format
 For each test case, print True if the string is a valid regular expression; otherwise, print False.
 Sample Input
 2
-.*\+
+.*\+ 
 .*+
 
 Sample Output
