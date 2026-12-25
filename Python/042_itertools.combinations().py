@@ -1,5 +1,5 @@
 """
-Pronlem Statement
+Problem Statement
 Objective
 You are given a string S and an integer k.
 
@@ -30,3 +30,15 @@ CH
 CK
 HK
 """
+
+from itertools import combinations
+
+S, k = input().split()
+
+S = sorted(S)
+
+for i in range(1,int(k) + 1):
+    result = combinations(S,i)
+    
+    for j in result:
+        print("".join(j))
