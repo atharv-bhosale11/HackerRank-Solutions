@@ -8,7 +8,7 @@ Your task is to print all possible combinations of length k from the string, all
 The combinations must be printed in lexicographically sorted order.
 Input Format
 A single line containing:
-- A string S.
+- A string S. 
 - An integer k, separated by a space.
 Constraints
 - The string contains only uppercase English alphabetic characters.
