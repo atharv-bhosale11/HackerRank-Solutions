@@ -27,4 +27,19 @@ bcdef
 Sample Output
 3
 2 1 1
-"""
+""" 
+
+n = int(input())
+
+words = {}
+
+for i in range(n): 
+    word = input() 
+    
+    if word in words:  
+        words[word] = words[word]  + 1
+    else:
+        words[word] = 1
+        
+print(len(words)) 
+print(*words.values())
