@@ -32,3 +32,14 @@ HH
 HK
 KK
 """
+
+from itertools import combinations_with_replacement
+
+S, k = input().split()
+
+S = sorted(S)
+
+result = combinations_with_replacement(S,int(k))
+
+for i in result:
+    print("".join(i))
