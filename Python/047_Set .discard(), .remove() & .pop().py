@@ -3,7 +3,7 @@ Objective
 You are given a non-empty set of integers and a number of commands.
 
 You must perform the given commands on the set.
-
+ 
 The available commands are:
 - pop: Removes an arbitrary element from the set.
 - remove(x): Removes element x from the set. Raises a KeyError if the element does not exist.
