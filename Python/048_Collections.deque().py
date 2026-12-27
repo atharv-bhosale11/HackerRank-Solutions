@@ -39,7 +39,7 @@ for i in range(N):
     elif command[0] == "append":
         d.append(command[1])
     elif command[0] == "pop":
-        d.pop()
+        d.pop() 
     elif command[0] == "popleft":
         d.popleft()
         
