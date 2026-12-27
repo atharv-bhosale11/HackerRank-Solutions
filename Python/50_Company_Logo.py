@@ -13,7 +13,7 @@ A single line containing a string s, representing the company name.
 Constraints
 - The string contains only lowercase English letters (a–`z`).
 - The string has at least three distinct characters.
-Output Format
+Output Format 
 Print the three most common characters and their occurrence counts, each on a separate line.
 - Sort by occurrence count in descending order.
 - If occurrence counts are equal, sort characters alphabetically.
