@@ -13,7 +13,7 @@ Input Format
 A single line containing a string of digits.
 Output Format
 Print the compressed groups as tuples in the format (count, digit), separated by spaces.
-Constraints
+Constraints 
 - All characters in the string are digits between 0 and 9.
 - The input string contains at least one character.
 Sample Input
