@@ -22,3 +22,13 @@ Sample Input
 Sample Output
 (1, 1) (3, 2) (1, 3) (2, 1)
 """
+
+from itertools import groupby
+
+S = input()
+
+for key,group in groupby(S):
+    
+    count = len(list(group))
+    
+    print((count,int(key)),end = " ")
