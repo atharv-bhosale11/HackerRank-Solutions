@@ -30,3 +30,13 @@ Sample Input
 Sample Output
 13
 """
+
+A = int(input())
+
+unionA = set(map(int,input().split()))
+
+B = int(input())
+
+unionB = set(map(int,input().split()))
+
+print(len(unionA.union(unionB)))
