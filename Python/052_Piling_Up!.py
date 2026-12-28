@@ -29,3 +29,34 @@ Sample Output
 Yes
 No
 """
+
+
+T = int(input())
+
+for i in range(T):
+
+    n = int(input())
+
+    blocks = list(map(int, input().split()))
+
+    top = float('inf')
+
+    while blocks:
+        if blocks[0] >= blocks[-1]:
+            cube = blocks.pop(0)
+
+        else:
+            cube = blocks.pop()
+
+        if cube <= top:
+            top = cube
+
+        else:
+            break
+            
+    if not blocks:
+        print("Yes")
+
+    else:
+        print("No")
+
