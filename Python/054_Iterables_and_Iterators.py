@@ -40,3 +40,21 @@ Therefore:
 
 Probability = 5 / 6 = 0.8333
 """
+
+from itertools import combinations 
+
+n = int(input())
+
+letters = input().split()
+
+k = int(input())
+
+result = list(combinations(letters,k))
+
+count = 0
+
+for i in result:
+    if 'a' in i:
+        count = count + 1
+        
+print(count /  len(result))
