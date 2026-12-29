@@ -10,7 +10,7 @@ print(divmod(177, 10))
 
 Output:
 (17, 7)
-
+ 
 Here:
 - Integer division: 177 // 10 = 17
 - Modulo operation: 177 % 10 = 7
