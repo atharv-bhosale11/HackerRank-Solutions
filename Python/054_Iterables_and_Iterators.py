@@ -24,4 +24,19 @@ a a c d
 Sample Output
 0.8333
 
+All possible combinations are:
+(a, a)
+(a, c)
+(a, d)
+(a, c)
+(a, d)
+(c, d)
+
+There are 6 possible combinations.
+
+Out of these, 5 combinations contain at least one 'a'.
+
+Therefore:
+
+Probability = 5 / 6 = 0.8333
 """
