@@ -34,5 +34,5 @@ m = int(input())
 B = set(map(int,input().split()))
 
 common = A.intersection(B)
-
+ 
 print(len(common))
