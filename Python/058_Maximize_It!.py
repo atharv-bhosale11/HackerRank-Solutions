@@ -10,7 +10,7 @@ Your task is to maximize the following expression:
 S = (a_1^2 + a_2^2 + \cdots + a_K^2) \bmod M
 \]
 Where:
-- K = Number of lists.
+- K = Number of lists. 
 - M = Modulo value.
 - a₁, a₂, ..., aₖ = Selected elements from each list.
 - % = Modulo operator (returns the remainder).
