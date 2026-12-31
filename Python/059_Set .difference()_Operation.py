@@ -43,3 +43,4 @@ French = set(map(int,input().split()))
 result = English.difference(French)
 
 print(len(result)) 
+ 
