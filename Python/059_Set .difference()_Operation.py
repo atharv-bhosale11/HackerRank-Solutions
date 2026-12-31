@@ -31,3 +31,15 @@ The students subscribed only to the English newspaper have roll numbers:
 
 Therefore, the total number of students is 4.
 """
+
+n = int(input())
+
+English = set(map(int,input().split()))
+
+m = int(input())
+
+French = set(map(int,input().split()))
+
+result = English.difference(French)
+
+print(len(result)) 
