@@ -73,6 +73,7 @@ The solutions cover the following Python concepts:
 | 034 | Calender Module | [View Code](034_Calendar_Module.py) |
 | 035 | Exceptions | [View Code](034_Calendar_Module.py)|
 | 036 | Collection Named Tuple | [View Code](036_Collections.namedtuple().py)|
+| 037 | Time Delta | [View Code](037_Time_Delta.py)|
 
 
 ## Learning Objectives
