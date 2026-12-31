@@ -54,7 +54,7 @@ The solutions cover the following Python concepts:
 | 015 | String Split and Join | [View Code](015_Split_and_Join.py) |
 | 016 | What's Your Name? | [View Code](016_What's_Your_Name?.py) |
 | 017 | Mutations | [View Code](017_Mutations.py) |
-| 018 | Find a String | [View Code]([018_Find%20a%20string.py)) |
+| 018 | Find a String | [View Code]([018_Find%20a%20string.py) |
 | 019 | String Validators | [View Code](019_String_Validators.py) |
 | 020 | Text Alignment | [View Code](020_Text_Alignment.py) |
 | 021 | Text Wrap | [View Code](021_Text_Wrap.py) |
