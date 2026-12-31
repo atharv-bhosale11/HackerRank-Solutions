@@ -37,3 +37,27 @@ Sample Input
 Sample Output
 206
 """
+
+from itertools import product
+
+K, M = map(int,input().split())
+
+lists =[]
+
+for i in range(K):
+    data = list(map(int, input().split()))
+    lists.append(data[1:])
+    
+result = 0
+
+for i in product(*lists):
+    total = 0
+    
+    for x in i:
+        total = total + x**2
+    
+    value = total % M
+    
+    result = max(result,value)
+    
+print(result)
