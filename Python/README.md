@@ -69,7 +69,7 @@ The solutions cover the following Python concepts:
 | 030 | itertools.permutations() | [View Code](030_itertools.permutations().py) |
 | 031 | Polar Coordinates | [View Code](031_Polar_Coordinates.py) |
 | 032 | Introduction to Sets | [View Code](032_Introduction_to_Sets.py) |
-| 033 | Default Dict Tutorial | [View Code](033_DefaultDict%20Tutorial.py)) |
+| 033 | Default Dict Tutorial | [View Code](033_DefaultDict%20Tutorial.py) |
 
 
 ## Learning Objectives
