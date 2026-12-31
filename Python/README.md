@@ -71,6 +71,7 @@ The solutions cover the following Python concepts:
 | 032 | Introduction to Sets | [View Code](032_Introduction_to_Sets.py) |
 | 033 | Default Dict Tutorial | [View Code](033_DefaultDict%20Tutorial.py) |
 | 034 | Calender Module | [View Code](034_Calendar_Module.py) |
+| 035 | Exceptions | [View Code](034_Calendar_Module.py)|
 
 
 ## Learning Objectives
