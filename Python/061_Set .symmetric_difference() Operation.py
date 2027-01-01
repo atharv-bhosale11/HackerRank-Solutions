@@ -31,3 +31,13 @@ Explanation
 The students subscribed to only one newspaper (English or French) have these roll numbers:
 4, 5, 7, 9, 10, 11, 21, 55
 """
+
+n = int(input())
+english = set(map(int,input().split()))
+
+m = int(input())
+french = set(map(int,input().split()))
+
+result = english.symmetric_difference(french)
+
+print(len(result))
