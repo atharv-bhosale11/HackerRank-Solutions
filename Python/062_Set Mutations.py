@@ -8,7 +8,7 @@ Python also provides the following operations to modify an existing set:
 Adds elements from another iterable or set.
 2. intersection_update()
 Keeps only the elements that are common to both sets.
-3. difference_update()
+3. difference_update() 
 Removes elements found in another iterable or set.
 4. symmetric_difference_update()
 Keeps elements that exist in either set, but not in both.
