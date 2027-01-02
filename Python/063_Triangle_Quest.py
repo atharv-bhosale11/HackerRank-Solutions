@@ -9,7 +9,7 @@ Sample Pattern
 For n = 5:
 1
 22
-333
+333 
 4444
 55555
 Task
@@ -37,3 +37,5 @@ Sample Output
 4444
 55555
 """
+
+for i in range(1, int(input())): print(i * (10**i - 1) // 9)
