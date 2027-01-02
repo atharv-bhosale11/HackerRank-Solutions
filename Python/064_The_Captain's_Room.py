@@ -36,3 +36,13 @@ Every room number appears exactly 5 times except room number 8, which appears on
 
 Therefore, the Captain's room number is 8.
 """
+
+K = int(input())
+
+rooms = list(map(int,input().split()))
+
+unique_room = set(rooms)
+
+result = (sum(unique_room) * K - sum(rooms)) //(K - 1)
+
+print(result)
