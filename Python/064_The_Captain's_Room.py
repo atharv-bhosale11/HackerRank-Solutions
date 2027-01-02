@@ -3,7 +3,7 @@ Problem Statement:
 
 The Captain's Room
 Mr. Anant Asankhya is the manager of the INFINITE hotel. The hotel has an unlimited number of rooms.
-
+ 
 One day, a finite number of tourists arrive at the hotel.
 
 The tourists consist of:
